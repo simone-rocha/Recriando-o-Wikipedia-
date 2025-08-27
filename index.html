@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página Principal</title>
+
+    <style>
+        /* Layout principal com três colunas */
+        .content {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        /* Menu lateral (esquerda) */
+        .sidebar {
+            width: 20%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        /* Conteúdo principal (centro) */
+        .main {
+            width: 60%;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        /* Menu de âncoras (direita) */
+        .anchors {
+            width: 20%;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 1px solid #ddd;
+            position: sticky;
+            top: 20px;
+            box-sizing: border-box;
+        }
+
+       
+
+        /* Estilo da seção de referências */
+        .references {
+            margin-top: 40px;
+            padding: 10px;
+            border-top: 1px solid #ccc;
+            font-size: 0.95em;
+        }
+
+        /* Rodapé */
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 0.9em;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>   
+        <div class="logo">
+            <img src="assets/images/logo.png" width="200" alt="Logo" />
+        </div>
+    </div>
+
+    <div class="bar"></div>
+
+    <div class="content">
+        <!-- Menu lateral -->
+        <div class="sidebar">
+            <h2>Menu</h2>
+            <ul>
+                <li><a href="#bates-motel">Bates Motel</a></li>
+            </ul>
+        </div>
+
+        <!-- Conteúdo principal -->
+        <div class="main">
+            <h1 id="bates-motel">Bates Motel</h1>
+            
+            <figure>
+                <img src="bates-motel.png" alt="Imagem promocional da série Bates Motel" width="600" />
+                <figcaption>Imagem promocional da série <strong>Bates Motel</strong>.</figcaption>
+            </figure>
+
+            <p><strong>Motel Bates</strong> (no original em inglês: <em>Bates Motel</em>) é uma série de televisão americana dos gêneros <strong>drama</strong>, <strong>terror psicológico</strong> e <strong>suspense</strong>.</p>
+
+            <p>Desenvolvida por Carlton Cuse, Kerry Ehrin e Anthony Cipriano, a série foi produzida pela Universal Television e exibida pela emissora A&E.</p>
+
+            <p>Ela serve como um <strong>"prólogo contemporâneo"</strong> do clássico filme <em>Psycho</em> (1960), de Alfred <a href="https://pt.wikipedia.org/wiki/Alfred_Hitchcock" target="_blank" rel="noopener noreferrer">Hitchcock</a>, baseado no livro de Robert Bloch. A história foca na vida de <strong>Norman Bates</strong> e sua mãe <strong>Norma</strong> antes dos acontecimentos mostrados no filme original.</p>
+
+            <p>A trama começa após a morte do marido de Norma. Ela compra um motel na cidade fictícia de White Pine Bay, localizada no estado de Oregon (EUA), para recomeçar a vida com o filho.</p>
+
+            <p>A série foi filmada em <u>Aldergrove, Colúmbia Britânica</u>, no Canadá, e estreou em <strong>18 de março de 2013</strong>.</p>
+
+            <p>A primeira temporada teve <strong>10 episódios</strong>, e após grande audiência, a série foi renovada várias vezes:</p>
+
+            <ul>
+                <li><strong>2ª temporada:</strong> renovada em abril de 2013, com 10 episódios</li>
+                <li><strong>3ª temporada:</strong> confirmada em abril de 2014</li>
+                <li><strong>4ª temporada:</strong> lançada em 2016</li>
+                <li><strong>5ª e última temporada:</strong> estreou em 20 de fevereiro de 2017</li>
+            </ul>
+
+            <p>A quinta temporada foi a mais aclamada pela crítica, encerrando a série de forma marcante.</p>
+
+            <h3 id="sinopse">Sinopse</h3>
+            <p>Após a misteriosa morte de seu marido, <strong>Norma Bates</strong> decidiu começar uma nova vida longe do Arizona, na pequena cidade de <strong>White Pine Bay</strong>, em Oregon, e leva o filho <strong>Norman</strong>, de 17 anos, com ela.</p>
+            <p>Ela compra um velho motel abandonado e a mansão ao lado. Mãe e filho sempre compartilharam uma relação complexa, quase incestuosa.</p>
+            <p>Trágicos acontecimentos vão empurrá-los ainda mais. Todos eles agora compartilham um <strong>segredo obscuro</strong>.</p>
+
+            <h3 id="trailer">Trailer</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/tJB8SQ_7rOM" title="Trailer Bates Motel" frameborder="0" allowfullscreen></iframe>
+
+            <!-- Seção de referências -->
+            <div class="references">
+                <h3>Referências</h3>
+                <p>O conteúdo desta página foi adaptado a partir do artigo disponível na <a href="https://pt.wikipedia.org/wiki/Bates_Motel" target="_blank" rel="noopener noreferrer">Wikipédia</a>.</p>
+            </div>
+        </div>
+
+        <!-- Navegação com âncoras -->
+        <div class="anchors">
+            <h2>Neste Artigo</h2>
+            <ul>
+                <li><a href="#bates-motel">Bates Motel</a></li>
+                <li><a href="#sinopse">Sinopse</a></li>
+                <li><a href="#trailer">Trailer</a></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
